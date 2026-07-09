@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Finder</h1>
+    <form id="weather-form">
+      <input id="city-input" type="text" placeholder="Enter city name" required />
+      <button type="submit">Get Weather</button>
+    </form>
+    <div id="error-message" class="error hidden"></div>
+    <div id="weather-card" class="weather-card hidden">
+      <div class="weather-header">
+        <h2 id="city-name"></h2>
+        <img id="weather-icon" alt="Weather icon" />
+      </div>
+      <p id="weather-description"></p>
+      <div class="weather-stats">
+        <div><strong>Temperature</strong><span id="temperature"></span></div>
+        <div><strong>Humidity</strong><span id="humidity"></span></div>
+        <div><strong>Wind Speed</strong><span id="wind-speed"></span></div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
